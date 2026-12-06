@@ -4,7 +4,7 @@ name:HTML Website CI
 on:
 push:
 branches:
-- madetr
+- master
 pull_request:
 branches:
    - master
