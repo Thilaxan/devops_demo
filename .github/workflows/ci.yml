@@ -1,10 +1,10 @@
-''' yaml
+
 name:HTML Website CI
 
 on:
 push:
 branches:
-- master
+   - master
 pull_request:
 branches:
    - master
@@ -24,4 +24,3 @@ jobs:
 
       - name: Display success message
         run: echo "CI workflow completed successfully!"
-'''
