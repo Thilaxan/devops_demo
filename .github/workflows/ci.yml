@@ -4,10 +4,10 @@ name:HTML Website CI
 on:
 push:
 branches:
-- main
+- madetr
 pull_request:
 branches:
-   - main
+   - master
 
 jobs:
   check-html:
